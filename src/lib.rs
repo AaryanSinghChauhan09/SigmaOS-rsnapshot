@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-rsnapshot: rsnapshot component model.
 //!
 //! Real implementation: rsnapshot_items, events, validation, deterministic storage.
