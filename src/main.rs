@@ -10,10 +10,7 @@
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
-use rsnapshot::{
-    config_path, list_snapshots, load_config, run_interval, snapshot_dir, RsnapshotConfig,
-    INTERVALS,
-};
+use rsnapshot::{config_path, list_snapshots, load_config, run_interval, snapshot_dir, INTERVALS};
 
 fn fail(msg: impl std::fmt::Display) -> ExitCode {
     eprintln!("sigmaos-rsnapshot: {msg}");
