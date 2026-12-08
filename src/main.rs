@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-rsnapshot — rotating snapshot backup CLI.
 //!
 //! Commands:
