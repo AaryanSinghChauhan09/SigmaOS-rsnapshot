@@ -18,24 +18,29 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-rsnapshot <command>\n\
+const USAGE: &str = "usage: sigmaos-rsnapshot <command>\n\
          \n\
          commands:\n\
          \x20 check [interval]\n\
          \x20 run <interval>        (hourly|daily|weekly|monthly)\n\
          \x20 list [interval]\n\
          \x20 restore <interval.N> <rel-path> <dest>\n\
-         \x20 config"
-    );
+         \x20 config";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let Some((cmd, rest)) = args.split_first() else {
         usage();
