@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rsnapshot-maintenance
-description: Maintain SigmaOS-rsnapshot (system): Rsnapshot
+description: "Maintain SigmaOS-rsnapshot (system): Rsnapshot"
 ---
 
 # SigmaOS-rsnapshot Maintenance & Parity Skill
