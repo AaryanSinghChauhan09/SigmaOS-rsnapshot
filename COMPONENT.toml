@@ -3,7 +3,7 @@ name = "SigmaOS-rsnapshot"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-rsnapshot — Backup component for SigmaOS."
+description = "rsnapshot-style rotating backup manager"
 upstream = []
 
 [contract]
