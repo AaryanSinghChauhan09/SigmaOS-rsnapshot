@@ -7,7 +7,7 @@ description = "rsnapshot-style rotating backup manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-rsnapshot"]
 depends_on = []
 
 [maturity]
