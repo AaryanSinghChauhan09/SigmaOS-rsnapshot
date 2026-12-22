@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Rsnapshot
+- **Description:** rsnapshot-style rotating backup manager
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rsnapshot` · Version `0.1.0` · Kind `backup` · Category `Backup`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

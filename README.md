@@ -1,6 +1,6 @@
 # SigmaOS-rsnapshot
 
-- **Description:** SigmaOS-rsnapshot — Backup component for SigmaOS.
+- **Description:** rsnapshot-style rotating backup manager
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~597 non-empty LOC
 - **Tests:** `tests/` present
