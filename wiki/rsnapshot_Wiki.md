@@ -4,7 +4,7 @@ Rsnapshot
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-rsnapshot`
 - **Maturity:** Implemented
 - **Language:** rust
 
